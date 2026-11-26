@@ -1,4 +1,6 @@
-# RetroBook
+# RetroBook — Literary Community Platform
+
+> Full-stack product · PostgreSQL, Prisma, recommendation engine and end-to-end smoke-test scripts.
 
 **Leia. Encontre. Compartilhe.**
 
